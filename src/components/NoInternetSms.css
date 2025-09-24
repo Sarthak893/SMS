@@ -1,0 +1,93 @@
+/* client/src/components/NoInternetSms.css */
+.sms-section {
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #f0f8f0, #e6f7e6);
+  text-align: center;
+  margin: 40px 0;
+}
+
+.sms-section h2 {
+  color: #28a745;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto 40px;
+}
+
+.sms-instructions {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  margin: 25px 0;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.step-number {
+  background: #28a745;
+  color: white;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+
+.step-content {
+  flex: 1;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.step-content code {
+  background: #f0f0f0;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+.phone-number {
+  background: #e3f2fd;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+}
+
+.sms-example {
+  background: #fff8e1;
+  padding: 15px;
+  border-left: 4px solid #ffc107;
+  margin: 15px 0;
+  font-style: italic;
+  text-align: left;
+  border-radius: 0 8px 8px 0;
+}
+
+.note {
+  margin-top: 30px;
+  font-size: 1.1rem;
+  color: #d32f2f;
+  font-weight: bold;
+  background: #ffebee;
+  padding: 15px;
+  border-radius: 8px;
+  display: inline-block;
+}
